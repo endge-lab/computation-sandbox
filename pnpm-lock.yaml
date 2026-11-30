@@ -22,8 +22,8 @@ importers:
         specifier: 9.3.0
         version: 9.3.0(@typescript-eslint/typescript-estree@8.68.0(typescript@6.0.3))(@typescript-eslint/utils@8.68.0(eslint@10.9.1)(typescript@6.0.3))(@vue/compiler-sfc@3.5.40)(eslint@10.9.1)(typescript@6.0.3)(vitest@2.1.9)
       '@endge/core':
-        specifier: 1.1.0-dev.13
-        version: 1.1.0-dev.13(@raphy-js/raph@1.0.1-dev.55)(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)
+        specifier: 2.0.0-dev.76
+        version: 2.0.0-dev.76(@raphy-js/raph@1.0.1-dev.55)(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)
       '@endge/utils':
         specifier: 1.0.0-dev.6
         version: 1.0.0-dev.6
@@ -158,6 +158,9 @@ packages:
     resolution: {integrity: sha512-y7/yvZ2TPAnR9+jnc00klvNNLkJiXFFrQA/hlLCcxA9a2A4zQIOimyFQ9XfwYKiGD1fb5GY8vbKIIgO8d5Tb2A==}
     engines: {node: '>= 20.12.0'}
 
+  '@date-fns/tz@1.5.0':
+    resolution: {integrity: sha512-lwYN/vDPeNRULcepoE/LO2Pgx+7/RV+S9ARfbc9lr2DtGkOD7pAiruHvbR1RX3Qyf6ja47EWJDMsNK5vK08DJg==}
+
   '@e18e/eslint-plugin@0.6.0':
     resolution: {integrity: sha512-JQkeXoZA12f9WM2H4t4IobIRqlPvYLeNAjZF6raFu2vmD5YoyuzKmwsLZNJ4g/39c3v1Se2ad3o+oq4y2et/RA==}
     peerDependencies:
@@ -169,8 +172,8 @@ packages:
       oxlint:
         optional: true
 
-  '@endge/core@1.1.0-dev.13':
-    resolution: {integrity: sha512-8ZrQ6N6Cye3JITe4etngd81/Kp7jp7MYS6FCx3iq0rldSL+W/NU7n26TlRQtaKr40jYxuKJnhUKI2d+aaph0bw==}
+  '@endge/core@2.0.0-dev.76':
+    resolution: {integrity: sha512-eCgbRTPWy8edx9a/8/bvpfiJ6Dtr739XCR1rvhH5vMdgC3aGXXknbpK65PayuUy81OM6jkKc43+H6Xiz0eSVwQ==}
     peerDependencies:
       '@raphy-js/raph': '>=1.0.0-dev.18 <2 || >=1.0.1-dev.25 <2'
       class-transformer: ^0.5.1
@@ -179,6 +182,9 @@ packages:
 
   '@endge/utils@1.0.0-dev.6':
     resolution: {integrity: sha512-QmZVPxLVKpIYot9HD38w1CdIljtaa7OeZDe01+vLkvFIEy3umM6FqlUHJRDcxzyVSC/3ZODj96Oitg7q5+ZEOg==}
+
+  '@endge/utils@1.0.0-dev.9':
+    resolution: {integrity: sha512-UAt7gqYtOV6GFMfMtUvkUHoo2BBSFIqp9n9DadPCcEZsGjlc17ouEZZdDvgjdGc24VbH0wQcIZFBetPmN+nLXw==}
 
   '@es-joy/jsdoccomment@0.91.0':
     resolution: {integrity: sha512-vgqlMGNNhZxwDYbUNIHj3Hskb4R28iqdXx90ufHyt/NeuTQkeqjTDslAs9I0/GCAfbxP5BpH5WsL1R1fht5Lxg==}
@@ -1678,6 +1684,9 @@ packages:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
 
+  idb@8.0.4:
+    resolution: {integrity: sha512-jd0ITCrN+Zah4J7R/Z2jnR3W7A4BXDAjmo62MwWuSjxCiueUAf7X5rbodEdidWzeknwXHmLpdZkoiiCppNi30Q==}
+
   identifier-regex@1.1.0:
     resolution: {integrity: sha512-SLX4H/vtcYlYnL7XqnuJKHU7Z8517TgsW9nmQiGOgMCjQ8V/deLYu6bEmbGoXe7WMMhc9+EUGyFFneHja8KabA==}
     engines: {node: '>=18'}
@@ -2728,6 +2737,8 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
+  '@date-fns/tz@1.5.0': {}
+
   '@e18e/eslint-plugin@0.6.0(eslint@10.9.1)':
     dependencies:
       empathic: 2.0.1
@@ -2736,12 +2747,12 @@ snapshots:
     optionalDependencies:
       eslint: 10.9.1
 
-  '@endge/core@1.1.0-dev.13(@raphy-js/raph@1.0.1-dev.55)(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)':
+  '@endge/core@2.0.0-dev.76(@raphy-js/raph@1.0.1-dev.55)(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)':
     dependencies:
       '@babel/generator': 7.29.8
       '@babel/parser': 7.29.9
       '@babel/types': 7.29.8
-      '@endge/utils': 1.0.0-dev.6
+      '@endge/utils': 1.0.0-dev.9
       '@raphy-js/raph': 1.0.1-dev.55
       '@typedworks/federation': 1.0.0-dev.1
       '@vue/compiler-dom': 3.5.40
@@ -2752,6 +2763,7 @@ snapshots:
       date-fns: 4.4.0
       fflate: 0.8.3
       graphql: 16.14.2
+      idb: 8.0.4
       lodash: 4.18.1
       mitt: 3.0.1
       oidc-client-ts: 3.5.0
@@ -2774,6 +2786,19 @@ snapshots:
       class-validator: 0.14.4
       date-fns: 2.30.0
       date-fns-tz: 2.0.1(date-fns@2.30.0)
+      lodash: 4.18.1
+      reflect-metadata: 0.2.2
+      ts-luxon: 6.2.0
+      uuid: 11.1.1
+
+  '@endge/utils@1.0.0-dev.9':
+    dependencies:
+      '@date-fns/tz': 1.5.0
+      '@microsoft/fetch-event-source': 2.0.1
+      '@typedworks/federation': 1.0.0-dev.1
+      class-transformer: 0.5.1
+      class-validator: 0.14.4
+      date-fns: 4.4.0
       lodash: 4.18.1
       reflect-metadata: 0.2.2
       ts-luxon: 6.2.0
@@ -4244,6 +4269,8 @@ snapshots:
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
+
+  idb@8.0.4: {}
 
   identifier-regex@1.1.0:
     dependencies:
